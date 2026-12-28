@@ -1,7 +1,7 @@
 {
   "name": "Alex_C.T",
   "version": "4.2.4",
-  "description": "Alejandro's clean six-profile media-server database for Radarr and Sonarr, using movie-focused efficient-codec preference, best-first strict profiles with hard gates, a relaxed Catalog ladder, concern-focused scoring, and cumulative Radarr movie size bonuses.",
+  "description": "Alex_C.T's clean six-profile media-server database for Radarr and Sonarr, using movie-focused efficient-codec preference, best-first strict profiles with hard gates, a relaxed Catalog ladder, concern-focused scoring, and cumulative Radarr movie size bonuses.",
   "arr_types": [
     "radarr",
     "sonarr"

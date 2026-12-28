@@ -1,4 +1,4 @@
-# Alejandro Profilarr PCD
+# Alex_C.T Profilarr PCD
 
 A centralized Profilarr database for Radarr and Sonarr. It favors technically
 rich encoded releases with strong HDR/Dolby Vision, surround or lossless audio,
